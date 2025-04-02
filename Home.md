@@ -1,7 +1,7 @@
 # Index
 
-## [Class notes](Class notes)
+[Class notes](Class notes)
 
-## Prompt history
+[Prompt history](Prompt history)
 
-## LLM notes
+[LLM notes](LLM notes)
