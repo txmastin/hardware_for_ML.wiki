@@ -2,6 +2,6 @@
 
 [Class notes](Class-notes)
 
-[Prompt history](Prompt-history.md)
+[Prompt history](Prompt-history)
 
-[LLM notes](LLM-notes.md)
+[LLM notes](LLM-notes)
