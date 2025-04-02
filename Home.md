@@ -1,6 +1,6 @@
 # Index
 
-[Class notes](Class-notes.md)
+[Class notes](Class-notes)
 
 [Prompt history](Prompt-history.md)
 
