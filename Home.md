@@ -5,3 +5,5 @@
 [Prompt history](Prompt-history)
 
 [LLM notes](LLM-notes)
+
+[Notes on reading materials](Reading-notes)
