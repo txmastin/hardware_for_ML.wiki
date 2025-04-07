@@ -8,3 +8,21 @@
     - heterogeneous computing is the future
 
 # Week 2
+
+## Main message for the week: **General Principles are out**: it's time for highly specialized hardware/software solutions
+
+- Provide visualizations in the documentation / wiki pages
+
+- For the challenges:
+    - include the question in the portfolio
+
+- "Codefest" #2 preparation:
+    - pick an AI/ML algorithm/workload which would benefit from specialized hardware. 
+    - review Google Scholar, etc., for state-of-the-art models
+    - compare to the results of the state-of-the-art.
+
+*quick thought:* analog, fractional-order, leaky integrate-and-fire neuron (memrister-based / supercapacitor-based / anything with hysteresis curve suitable for memory trace of FLIF).
+    - verilog may not support the analog components, but I could solve the diff eq in C and import it into verilog?
+
+
+
