@@ -61,4 +61,34 @@ In this manner, attempt to get good info on bottlenecks / performance metrics
 
 - The benefit of a co-processor should outweight the "cost" of using the co-processor. For example, using a *high-latency* data bus to send instructions/data to a *really fast* processor doesn't matter if the latency is higher than the processing speed gains.
 
+# Week 4
+
+## Notes on github / portfolio
+
+- Update weekly
+- Push code out often
+- Organize portfolio logically
+- Make sure the work is able to be replicated easily
+
+## GPUs / CUDA / DNNs and CNNs
+
+- TPU -> general tensor product tools (may include google's tensor core, GPUs, neural accelerators, etc.)
+- General co-processing mechanism:
+    - application code splits off compute heavy tasks to dedicated hardware
+    - the rest of the instructions go to general purpose hardware
+- GPU -> Single Instruction Multiple Threads (SIMT), Single Instruction Multiple Data (SIMD)
+    - Streaming Multiprocessor (SM)
+- CUDA core is typically something like the following:
+    - Dispatch Port
+    - Operand Collector
+    - FP Unit(s)
+    - Results Queue
+- There are also:
+    - INT cores for things like integer mult, div, add, and bitwise operators
+    - SFU cores for execution of transcendental functions, trig functions, etc.
+- Warp is a bundle of threads
+- CUDA: threads -> thread blocks -> kernel grids
+    - cuda has automatic scaling to the number of cuda cores in the GPU
+- Uses "kernels" : kernel<<M,T>>
+
 
