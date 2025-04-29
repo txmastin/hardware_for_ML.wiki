@@ -91,4 +91,8 @@ In this manner, attempt to get good info on bottlenecks / performance metrics
     - cuda has automatic scaling to the number of cuda cores in the GPU
 - Uses "kernels" : kernel<<M,T>>
 
+# Week 5
 
+> Discovering a periodic table for machine learning / generalized loss function (relating to kullback-leibler divergence)
+
+"To spike or not to spike"
