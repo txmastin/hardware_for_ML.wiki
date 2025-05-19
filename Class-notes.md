@@ -96,3 +96,14 @@ In this manner, attempt to get good info on bottlenecks / performance metrics
 > Discovering a periodic table for machine learning / generalized loss function (relating to kullback-leibler divergence)
 
 "To spike or not to spike"
+
+Systolic Arrays - synchronous computing system with small compute nodes, where each compute node does the same kind of instruction
+
+# Week 6
+
+> Let's pretend it's a good day
+
+- in memory computing (IMC / PiM)
+    - non-von neuman processing
+- 
+
