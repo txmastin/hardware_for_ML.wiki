@@ -11,3 +11,5 @@
 [Notes on reading materials](Reading-notes)
 
 [Random thoughts](Random-thoughts)
+
+[Project description](README)
